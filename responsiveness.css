@@ -1,0 +1,16 @@
+@media (max-width :900px) {
+    li {
+        width: 257px;
+        height: 193px;
+    }
+
+    .btn {
+        padding: 10px;
+        font-size: 15px;
+        border-radius: 7px;
+    }
+
+    .h1 {
+        font-size: 25px;
+    }
+}

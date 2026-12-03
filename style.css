@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+body {
+    color: white;
+}
+
+.h1 {
+    margin: 10px 0px;
+    color: black;
+}
+
+.notes-app {
+    height: 53vh;
+    background-color: #c5bfbf;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input {
+    width: 96vw;
+    height: 30vh;
+
+}
+
+.input-text {
+    width: 98%;
+    height: 90%;
+    border-radius: 8px;
+    color: black;
+    font-size: 1rem;
+    border: 2px solid black;
+    box-shadow: 5px 5px 10px 2px black;
+    padding: 10px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    cursor: pointer;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+}
+
+.add {
+    color: white;
+    background-color: black;
+}
+
+.delete {
+    color: white;
+    background-color: black;
+}
+.delete-list {
+    color: white;
+    background-color: black;
+}
+.notes-list{
+    background-color: black;
+}
+.ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+li {
+    /* is ka matlab ha ka jab line khatam ho jay to new line sa kasa shuru kara */
+    white-space: normal;
+    /* is ka matlab ha ka jab line kham ho jay and last word long to is kha is tora new kine ma jana ka lia  */
+    overflow-wrap: anywhere;
+    width: 290px;
+    height: 290px;
+    font-size: 1rem;
+    display: inline-flex;
+
+    margin: 12px;
+    text-decoration: none;
+    list-style: none;
+    border-radius: 10px;
+    padding: 10px;
+}
